@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* ================= BODY ================= */
+body{
+    background: radial-gradient(circle at top, #0f172a, #020617);
+    color: white;
+    transition: all 0.6s ease;
+    min-height: 100vh;
+}
+
+/* ================= LOGO ================= */
+.logo-box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon{
+    font-size: 32px;
+    filter: drop-shadow(0 0 10px #00c6ff);
+}
+
+/* 🌟 improved logo */
+.logo-text{
+    display: flex;
+    flex-direction: column;
+    font-weight: 900;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(0,198,255,0.4);
+}
+
+/* ================= NAVBAR ================= */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 18px 60px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+ul{
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    position: relative;
+}
+
+a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#00c6ff;
+    transition:0.3s;
+}
+
+a:hover::after{
+    width:100%;
+}
+
+/* ================= BUTTONS ================= */
+button{
+    padding: 12px 22px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+button:hover{
+    transform: translateY(-4px);
+    background: linear-gradient(45deg, #ff4b2b, #00c6ff);
+    box-shadow: 0 0 25px rgba(0,198,255,0.4);
+}
+
+/* ================= HERO ================= */
+.hero{
+    height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("song1.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size: 78px;
+    font-weight: 900;
+    text-shadow: 0 0 25px rgba(0,198,255,0.4);
+}
+
+.hero p{
+    font-size: 20px;
+    opacity: 0.85;
+    margin: 15px 0;
+}
+
+/* ================= MOOD SECTION FIX ================= */
+.mood-section{
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.moods{
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* ================= SONG CARDS ================= */
+.songs{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.card{
+    width: 280px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+    transition: 0.4s ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card img{
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 35px rgba(0,198,255,0.3);
+}
+
+/* ================= PLAYLIST ================= */
+.featured{
+    text-align: center;
+}
+
+.playlist{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 40px;
+}
+
+.playlist-card{
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(15px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 20px;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.playlist-card:hover{
+    transform: scale(1.07);
+    background: linear-gradient(45deg, #ff4b2b, #00c6ff);
+}
+
+/* ================= ACTIVE ================= */
+.activeMood{
+    background: linear-gradient(45deg, #ff4b2b, #00c6ff) !important;
+    transform: scale(1.12);
+}
+
+/* ================= ABOUT ================= */
+.about{
+    padding: 70px 20px;
+    text-align: center;
+    background: rgba(255,255,255,0.04);
+    margin: 50px;
+    border-radius: 20px;
+}
+
+footer{
+    background: #0a0a0a; 
+    color: white; 
+    text-align: center; 
+    padding: 30px;
+}
+
+/* ================= DARK MODE ================= */
+.dark{
+    background: #050505;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+
+    nav{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+    .songs{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .playlist{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= ANIMATION ================= */ 
+@keyframes fade{ 
+    from{ opacity: 0;
+    } 
+    to{ opacity: 1; 
+    }
+ }

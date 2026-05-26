@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Mood Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav>
+
+    <div class="logo-box">
+    <div class="logo-icon">🎵</div>
+    <div class="logo-text">
+        MoodBeats
+    </div>
+    </div>
+
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#playlist">Playlist</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <button id="darkbtn">
+            Dark Mode
+        </button>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+
+        <h1>Feel The Music 🎶</h1>
+
+        <p>Choose songs according to your mood</p>
+
+        <button id="exploreBtn">Explore Now</button>
+
+    </section>
+
+    <!-- MOOD SECTION -->
+    <section class="mood-section">
+
+        <h2 id="title">Select Your Mood</h2>
+
+        <div class="moods">
+
+            <button id="happybtn">Happy 😀</button>
+            <button id="sadbtn">Sad 😢</button>
+            <button id="chillbtn">Chill 😎</button>
+            <button id="romanticbtn">Romantic ❤️</button>
+
+        </div>
+
+    </section>
+
+    <!-- SONGS -->
+    <section class="songs" id="songs">
+
+    <!-- SONG 1 -->
+    <div class="card">
+        <img src="song1.jpg">
+        <h2>Happy Vibes</h2>
+        <p>Joyful Music 🎉</p>
+
+        <!-- AUDIO -->
+        <audio class="audio">
+            <source src="song1.mp3" type="audio/mp3">
+        </audio>
+
+        <button class="playbtn">▶ Play</button>
+        <button class="likebtn">🤍 Like</button>
+    </div>
+
+    <!-- SONG 2 -->
+    <div class="card">
+        <img src="song2.jpg">
+        <h2>Sad Rain</h2>
+        <p>Emotional Mood 🌧️</p>
+
+        <audio class="audio">
+            <source src="song2.mp3" type="audio/mp3">
+        </audio>
+
+        <button class="playbtn">▶ Play</button>
+        <button class="likebtn">🤍 Like</button>
+    </div>
+
+    <!-- SONG 3 -->
+    <div class="card">
+        <img src="song3.png">
+        <h2>Chill Sunset</h2>
+        <p>Relax Vibes 🌅</p>
+
+        <audio class="audio">
+            <source src="song3.mp3" type="audio/mp3">
+        </audio>
+
+        <button class="playbtn">▶ Play</button>
+        <button class="likebtn">🤍 Like</button>
+    </div>
+
+    <!-- SONG 4 -->
+    <div class="card">
+        <img src="song4.jpg">
+        <h2>Romantic Mood</h2>
+        <p>Love Vibes ❤️</p>
+
+        <audio class="audio">
+            <source src="song4.mp3" type="audio/mp3">
+        </audio>
+
+        <button class="playbtn">▶ Play</button>
+        <button class="likebtn">🤍 Like</button>
+    </div>
+
+    <!-- SONG 5 -->
+    <div class="card">
+        <img src="song5.jpg">
+        <h2>Party Mode</h2>
+        <p>DJ Lights 🔥</p>
+
+        <audio class="audio">
+            <source src="song5.mp3" type="audio/mp3">
+        </audio>
+
+        <button class="playbtn">▶ Play</button>
+        <button class="likebtn">🤍 Like</button>
+    </div>
+</section>
+
+    <!-- PLAYLIST SECTION -->
+    <section class="featured" id="playlist">
+
+        <h1>Trending Playlist 🔥</h1>
+
+        <div class="playlist">
+
+           <div class="playlist-card" data-name="Top Hits 🎧">Top Hits 🎧</div>
+           <div class="playlist-card" data-name="Weekly Songs 📈">Weekly Songs 📈</div>
+           <div class="playlist-card" data-name="Chill Beats 🌙">Chill Beats 🌙</div>
+           <div class="playlist-card" data-name="Romantic Hits ❤️">Romantic Hits ❤️</div>
+           <div class="playlist-card" data-name="Party Mix 🔥">Party Mix 🔥</div>
+           <div class="playlist-card" data-name="Sad Vibes 🌧️">Sad Vibes 🌧️</div>
+        </div>
+
+    </section>
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <h1>About MoodBeats 🎵</h1>
+        <p>
+         MoodBeats is a modern music player website where you can enjoy songs according to your mood.
+         Happy, Sad, Chill, Romantic, and Party vibes are all available in one place.
+        </p>
+    </section>
+    <!-- FOOTER -->
+    <footer>
+        <h2>MoodBeats 🎵</h2>
+
+        <p>Follow us on social media</p>
+
+        <p>© 2026 All Rights Reserved</p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
